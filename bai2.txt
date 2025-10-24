@@ -1,0 +1,9 @@
+Ứng dung Ngân hàng điện tử
+- Yêu cầu chức năng:
+	+ Đăng kí, đăng nhập người dung
+	+ Thanh toán hoá đơn
+	+ Quản lý tài khoản
+- Yêu cầu phi chức năng
+	+ Bảo mật dữ lieu
+	+ Hiệu năng
+	+ Khả năng mở rộng
